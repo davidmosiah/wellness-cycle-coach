@@ -16,17 +16,32 @@
 <p align="center">
   <a href="https://github.com/davidmosiah/wellness-cycle-coach/stargazers"><img src="https://img.shields.io/github/stars/davidmosiah/wellness-cycle-coach?style=for-the-badge&labelColor=0F172A&color=FBBF24&logo=github" alt="GitHub stars" /></a>
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/BUILT_FOR-MCP-7C3AED?style=for-the-badge&labelColor=0F172A" alt="Built for MCP" /></a>
-  <a href="https://github.com/davidmosiah/delx-wellness-hermes"><img src="https://img.shields.io/badge/HERMES-one--command_setup-10B981?style=for-the-badge&labelColor=0F172A" alt="Hermes" /></a>
-  <a href="https://github.com/davidmosiah/delx-wellness-openclaw"><img src="https://img.shields.io/badge/OPENCLAW-one--command_setup-FB923C?style=for-the-badge&labelColor=0F172A" alt="OpenClaw" /></a>
+  <a href="https://github.com/davidmosiah/delx-wellness-hermes"><img src="https://img.shields.io/badge/HERMES-profile_setup-10B981?style=for-the-badge&labelColor=0F172A" alt="Hermes" /></a>
+  <a href="https://github.com/davidmosiah/delx-wellness-openclaw"><img src="https://img.shields.io/badge/OPENCLAW-profile_setup-FB923C?style=for-the-badge&labelColor=0F172A" alt="OpenClaw" /></a>
 </p>
 
 <p align="center">
   <strong>🌙 Why this exists:</strong> Most AI agents treat the body as a single context-free unit. But energy, recovery, training tolerance, nutrient needs and even cognitive bandwidth shift across the menstrual cycle. <code>wellness-cycle-coach</code> gives any agent <strong>phase-aware</strong> guidance — and never stores cycle data to do it.
 </p>
 
-> ⚡ **One-command install** — pick your runtime:
-> - [Delx Wellness for Hermes](https://github.com/davidmosiah/delx-wellness-hermes): `npx -y delx-wellness-hermes setup`
-> - [Delx Wellness for OpenClaw](https://github.com/davidmosiah/delx-wellness-openclaw): `npx -y delx-wellness-openclaw setup`
+> **[Set up Cycle Coach](https://wellness.delx.ai/connectors/cycle-coach)** and connect your MCP client. Ask your agent to call `cycle_connection_status` to check the local setup.
+>
+> **This connector is optional.** Choose a command to preview it in Hermes or OpenClaw without saving a profile.
+> The commands use verified GitHub releases. The installers on npm may select older connector versions.
+>
+> [Hermes 0.4.0 and checksum](https://github.com/davidmosiah/delx-wellness-hermes/releases/tag/v0.4.0)
+>
+> ```sh
+> npx --yes --ignore-scripts https://github.com/davidmosiah/delx-wellness-hermes/releases/download/v0.4.0/delx-wellness-hermes-0.4.0.tgz install --connectors wellness_cycle_coach --dry-run
+> ```
+>
+> [OpenClaw 0.3.0 and checksum](https://github.com/davidmosiah/delx-wellness-openclaw/releases/tag/v0.3.0)
+>
+> ```sh
+> npx --yes --ignore-scripts https://github.com/davidmosiah/delx-wellness-openclaw/releases/download/v0.3.0/delx-wellness-openclaw-0.3.0.tgz install --connectors wellness_cycle_coach --dry-run
+> ```
+>
+> Compare the preview with the [published connector versions](https://github.com/davidmosiah/delx-wellness/blob/main/docs/release-index.md). Back up an existing profile and include every connector you want to keep before applying changes.
 
 ---
 
